@@ -1,7 +1,7 @@
 {
   "symbol": "QQQ",
-  "updatedAt": "2026-11-30 11:50 ET",
-  "generatedAtUnix": 1796057436,
+  "updatedAt": "2026-11-30 12:00 ET",
+  "generatedAtUnix": 1796058054,
   "price": 722.84,
   "change": 8.19,
   "changePct": 1.146,
@@ -27,10 +27,10 @@
   "execution": {
     "phase": "Ventana de entrada abierta",
     "entryStartEt": "10:30 ET",
-    "minsToEntryStart": -81,
-    "minutesSinceEntryStart": 80,
+    "minsToEntryStart": -91,
+    "minutesSinceEntryStart": 90,
     "entryCutoffEt": "13:30 ET",
-    "minsToCutoff": 99,
+    "minsToCutoff": 89,
     "hardExitEt": "15:15 ET",
     "timeStopTriggered": false,
     "entryWindowOpen": true,
@@ -64,7 +64,7 @@
     "score": 0,
     "items": [],
     "nextBig": null,
-    "summary": "Macro no disponible",
+    "summary": "Macro no disponible (HTTP 401)",
     "source": "macro_unavailable"
   },
   "earnings": {
