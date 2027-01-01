@@ -1,7 +1,7 @@
 {
   "symbol": "QQQ",
-  "updatedAt": "2027-01-01 14:48 ET",
-  "generatedAtUnix": 1798832923,
+  "updatedAt": "2027-01-01 14:50 ET",
+  "generatedAtUnix": 1798833025,
   "price": 722.84,
   "change": 8.19,
   "changePct": 1.146,
@@ -27,10 +27,10 @@
   "execution": {
     "phase": "Fuera de ventana",
     "entryStartEt": "10:30 ET",
-    "minsToEntryStart": -259,
-    "minutesSinceEntryStart": 258,
+    "minsToEntryStart": -261,
+    "minutesSinceEntryStart": 260,
     "entryCutoffEt": "13:30 ET",
-    "minsToCutoff": -79,
+    "minsToCutoff": -81,
     "hardExitEt": "15:15 ET",
     "timeStopTriggered": false,
     "entryWindowOpen": false,
